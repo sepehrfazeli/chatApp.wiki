@@ -18,7 +18,7 @@ A real-time chat application built with .NET 9, React, and SignalR.
 
 ### **Method 1: Docker Compose (Easiest)**
 
-Go to [text](url)
+Go to [Local-Setup-Guide](https://github.com/sepehrfazeli/chatApp/wiki/Local-Setup-Guide-%E2%80%90-Chat-Application)
 
 ### **Method 2: Individual Docker Containers**
 
